@@ -1,0 +1,36 @@
+{
+  "base_draft": "drafts/base_system.dfx",
+  "output_format": "csv",
+  "cases": [
+    {
+      "case_id": 1,
+      "description": "インバータをBUS_103に接続、LINE_12_34で事故",
+      "inverter_bus": "BUS_103",
+      "inverter_P": 50.0,
+      "inverter_Q": 10.0,
+      "fault_location": "LINE_12_34",
+      "fault_time": 5.0,
+      "simulation_time": 100.0
+    },
+    {
+      "case_id": 2,
+      "description": "インバータをBUS_205に接続、LINE_23_45で事故",
+      "inverter_bus": "BUS_205",
+      "inverter_P": 75.0,
+      "inverter_Q": 15.0,
+      "fault_location": "LINE_23_45",
+      "fault_time": 5.0,
+      "simulation_time": 100.0
+    },
+    {
+      "case_id": 3,
+      "description": "インバータをBUS_310に接続、LINE_34_56で事故",
+      "inverter_bus": "BUS_310",
+      "inverter_P": 100.0,
+      "inverter_Q": 20.0,
+      "fault_location": "LINE_34_56",
+      "fault_time": 5.0,
+      "simulation_time": 100.0
+    }
+  ]
+}

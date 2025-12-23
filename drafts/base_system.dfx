@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  RTDS Draft File (Placeholder)
+
+  注意: これはプレースホルダーファイルです
+  実際のRSCAD Draftファイル (.dfx) に置き換える必要があります
+
+  実際のDraftファイルの構造を確認後、以下を含める必要があります:
+  - Components: インバータ、負荷、スイッチなどのコンポーネント
+  - Connections: コンポーネント間の接続情報
+  - Parameters: 各コンポーネントのパラメータ設定
+  - Buses: バス情報
+-->
+<RTDSDraft version="1.0">
+  <ProjectInfo>
+    <Name>Base System</Name>
+    <Description>ベースとなる系統モデル</Description>
+    <Created>2024-12-23</Created>
+  </ProjectInfo>
+
+  <Components>
+    <!-- インバータコンポーネント (例) -->
+    <Component id="INV_1" type="Inverter" name="INVERTER_1">
+      <Position x="100" y="100"/>
+      <Parameters>
+        <Parameter name="bus" value="BUS_100"/>
+        <Parameter name="P_rated" value="100.0"/>
+        <Parameter name="Q_rated" value="20.0"/>
+      </Parameters>
+    </Component>
+
+    <!-- バスコンポーネント (例) -->
+    <Component id="BUS_100" type="Bus" name="BUS_100">
+      <Position x="200" y="100"/>
+      <Parameters>
+        <Parameter name="voltage" value="1.0"/>
+        <Parameter name="angle" value="0.0"/>
+      </Parameters>
+    </Component>
+
+    <Component id="BUS_103" type="Bus" name="BUS_103">
+      <Position x="300" y="100"/>
+      <Parameters>
+        <Parameter name="voltage" value="1.0"/>
+        <Parameter name="angle" value="0.0"/>
+      </Parameters>
+    </Component>
+
+    <Component id="BUS_205" type="Bus" name="BUS_205">
+      <Position x="400" y="100"/>
+      <Parameters>
+        <Parameter name="voltage" value="1.0"/>
+        <Parameter name="angle" value="0.0"/>
+      </Parameters>
+    </Component>
+
+    <!-- 送電線コンポーネント (例) -->
+    <Component id="LINE_1" type="TransmissionLine" name="LINE_12_34">
+      <Parameters>
+        <Parameter name="from_bus" value="BUS_100"/>
+        <Parameter name="to_bus" value="BUS_103"/>
+        <Parameter name="length" value="100.0"/>
+      </Parameters>
+    </Component>
+  </Components>
+
+  <Connections>
+    <!-- コンポーネント間の接続 -->
+    <Connection from="INV_1" to="BUS_100" type="electrical"/>
+    <Connection from="BUS_100" to="LINE_1" type="electrical"/>
+  </Connections>
+
+  <Parameters>
+    <!-- グローバルパラメータ -->
+    <Parameter name="base_frequency" value="60.0"/>
+    <Parameter name="base_voltage" value="154.0"/>
+    <Parameter name="time_step" value="0.00005"/>
+  </Parameters>
+</RTDSDraft>

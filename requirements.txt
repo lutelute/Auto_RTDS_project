@@ -1,0 +1,27 @@
+# RTDS Automation System - Python Dependencies
+
+# XML処理
+lxml>=4.9.0
+
+# データ処理・解析
+pandas>=1.5.0
+numpy>=1.23.0
+
+# 可視化
+matplotlib>=3.6.0
+
+# ユーティリティ
+python-dateutil>=2.8.0
+
+# ロギング・デバッグ
+# loguru>=0.7.0  # オプション: より高機能なロガー
+
+# RSCAD API (ベンダー提供)
+# rscad-api  # TODO: ベンダーから入手後追加
+
+# 開発用依存関係 (オプション)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=0.990
